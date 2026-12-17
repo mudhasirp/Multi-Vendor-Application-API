@@ -9,7 +9,9 @@ const userRoutes=require("./Routes/userRoutes")
 const vendorRoutes=require("./Routes/vendorRoutes")
 const app = express();
 const PORT = process.env.PORT || 5000;
+const dns = require("node:dns");
 
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
 connectDB();
 
 app.use(express.json());

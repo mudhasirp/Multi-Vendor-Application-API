@@ -54,3 +54,4 @@ const payoutSchema = new Schema(
 );
 
 module.exports = mongoose.model("Payout", payoutSchema);
+

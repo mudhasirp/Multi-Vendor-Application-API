@@ -420,6 +420,7 @@ const changePassword = async (req, res) => {
     res.status(500).json({ message: "Server error" });
   }
 };
+
 const logoutAllDevices=async (req,res)=>{
    try {
     console.log(req.user)
